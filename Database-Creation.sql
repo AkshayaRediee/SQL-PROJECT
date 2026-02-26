@@ -1,0 +1,2 @@
+CREATE DATABASE My_SQL_Project;
+USE My_SQL_Project;
